@@ -1,0 +1,16 @@
+# Binaries & object files
+*.exe
+*.o
+*.out
+
+# Archives & recordings
+*.zip
+*.mp4
+
+# Local IDE, sample & study materials
+.vscode/
+prng_sample/
+Lab01.pdf
+Cam_Nang_Van_Dap_Diffie_Hellman.pdf
+Phan_Tich_Chi_Tiet_Code_Report_Va_Toi_Uu.pdf
+Script_Trinh_Bay_Tao_Khoa_Va_Uu_Nhuoc_Diem.pdf
